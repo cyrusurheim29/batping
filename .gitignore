@@ -36,6 +36,26 @@ setup_claude.sh
 *.env
 *_api_key*
 
+# ── Top-level drafts / backups / media that don't belong in the repo ─────────
+# Presentations and their backups
+/BATPING_*.pptx
+/BATPING_*.pptx.bak
+/BATPING_*presentation*.pptx
+/*copy.pptx
+~$*.pptx
+*.bak
+
+# Loose top-level PDFs / photos that got dropped in while working
+/BATPING_wind_simulator.html
+/IMG_*.jpeg
+/IMG_*.jpg
+/IMG_*.heic
+/IMG_*.HEIC
+/cyrusurheim_*.pdf
+/PRISE_*.pdf
+/PS9-*.pdf
+/LNA-*.pdf
+
 # ── OS ────────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
